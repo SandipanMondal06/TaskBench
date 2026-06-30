@@ -1,0 +1,6 @@
+{
+  "name": "TaskBench",
+  "description": "An AI Chief Productivity Officer that actively reduces deadline risks using multi-agent reasoning and mathematical scheduling optimization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
